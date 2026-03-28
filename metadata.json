@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Copy of ThinkNest - Learning Beyond Answers",
+  "description": "An emotionally safe, creative learning platform for children that encourages curiosity and deep thinking beyond simple answers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
